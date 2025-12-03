@@ -27,7 +27,7 @@ If one class changes, it may force changes in dependent classes.
 
 ### 🔹 Example
 
-```java
+
 public class OracleDatabase {
     public String getUserDetails() {
         return "Data from Oracle DB";
